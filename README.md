@@ -1,2 +1,2 @@
 # dataset
-dataset sekripsi
+dataset skripsi
